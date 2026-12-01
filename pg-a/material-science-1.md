@@ -7,11 +7,6 @@ permalink: /pg-a/material-science-1/
 [← Home]({{ '/' | relative_url }})
 
 ## Material Science I
-
-*Physics (Postgraduate) A*
-
-### Syllabus
-
 - **Reciprocal lattice and diffraction:** Reciprocal lattice vectors, Brillouin zones, Laue equations, Ewald construction, structure factor and systematic absences, atomic form factor, Laue, rotating-crystal and powder methods, electron and neutron diffraction.
 - **Bonding in solids:** Ionic bonding with Madelung constant and lattice energy, covalent, metallic, van der Waals bonding and Lennard-Jones potential, hydrogen bonding.
 - **Elastic properties:** Stress, strain, elastic constants and moduli.

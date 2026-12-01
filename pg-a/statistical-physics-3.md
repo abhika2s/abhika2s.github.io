@@ -7,11 +7,6 @@ permalink: /pg-a/statistical-physics-3/
 [← Home]({{ '/' | relative_url }})
 
 ## Statistical Physics III
-
-*Physics (Postgraduate) A*
-
-### Syllabus
-
 - **Foundations:** Phase space and density of states, ergodic hypothesis, postulate of equal a priori probabilities.
 - **Microcanonical ensemble:** S = k ln Ω, phase-space counting for the ideal gas, Gibbs paradox, Sackur–Tetrode equation.
 - **Canonical ensemble:** Derivation, energy fluctuations, equipartition and virial theorems, free-energy calculations.

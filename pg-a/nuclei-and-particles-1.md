@@ -7,11 +7,6 @@ permalink: /pg-a/nuclei-and-particles-1/
 [← Home]({{ '/' | relative_url }})
 
 ## Nuclei and Particles I
-
-*Physics (Postgraduate) A*
-
-### Syllabus
-
 - **Nuclear properties:** Size, shape and charge distribution from electron scattering, R = r<sub>0</sub>A<sup>1/3</sup>, spin and parity, magnetic dipole and electric quadrupole moments.
 - **Binding energy:** Semi-empirical mass formula and its terms, valley of stability, mass parabolas, liquid drop model.
 - **Nuclear force:** Short range, saturation, spin dependence, tensor component, charge independence and charge symmetry, Yukawa potential, form of the nucleon–nucleon potential.

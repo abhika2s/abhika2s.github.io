@@ -7,11 +7,6 @@ permalink: /pg-a/experimental-methods-3/
 [← Home]({{ '/' | relative_url }})
 
 ## Experimental Methods III
-
-*Physics (Postgraduate) A*
-
-### Syllabus
-
 - **Data analysis:** Precision and accuracy, general formula for propagation of errors, weighted mean, least-squares fit of a straight line with uncertainties in slope and intercept, linear and non-linear curve fitting, chi-square test and goodness of fit, data interpretation.
 - **Electrical measurement:** Two-probe and four-probe resistance measurement, grounding, ground loops, shielding.
 - **Noise:** Thermal (Johnson) noise, shot noise, 1/f noise, signal-to-noise ratio.
