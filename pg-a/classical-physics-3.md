@@ -7,7 +7,7 @@ permalink: /pg-a/classical-physics-3/
 [← Home]({{ '/' | relative_url }})
 
 ## Classical Physics III
-- **Calculus of variations:** Euler equation, Beltrami identity, brachistochrone, geodesics, minimal surfaces, isoperimetric problems with Lagrange multipliers.
-- **Lagrangian formalism:** Virtual work and D’Alembert’s principle, Hamilton’s principle, holonomic and non-holonomic constraints, constraint forces from Lagrange multipliers, velocity-dependent potentials and the charged-particle Lagrangian, gauge freedom of the Lagrangian, Noether’s theorem.
-- **Central force problem:** Reduction of the two-body problem and reduced mass, effective potential, orbit (Binet) equation, classification of orbits by energy, stability of circular orbits, Bertrand’s theorem, Laplace–Runge–Lenz vector, virial theorem.
-- **Scattering and oscillations** Laboratory and centre-of-mass frames and transformations between them, impact parameter, differential and total cross-sections, hard-sphere scattering, Rutherford scattering formula, small oscillations, expansion about equilibrium, kinetic and potential energy matrices, secular equation, normal coordinates, linear triatomic molecule.
+- **Calculus of Variations:** Euler equation, Beltrami identity, brachistochrone, geodesics, minimal surfaces, isoperimetric problems with Lagrange multipliers.
+- **Lagrangian Formalism:** Virtual work and D’Alembert’s principle, Hamilton’s principle, holonomic and non-holonomic constraints, constraint forces from Lagrange multipliers, velocity-dependent potentials and the charged-particle Lagrangian, gauge freedom of the Lagrangian, Noether’s theorem.
+- **Central Force Problem:** Reduction of the two-body problem and reduced mass, effective potential, orbit (Binet) equation, classification of orbits by energy, stability of circular orbits, Bertrand’s theorem, Laplace–Runge–Lenz vector, virial theorem.
+- **Scattering and Oscillations** Laboratory and centre-of-mass frames and transformations between them, impact parameter, differential and total cross-sections, hard-sphere scattering, Rutherford scattering formula, small oscillations, expansion about equilibrium, kinetic and potential energy matrices, secular equation, normal coordinates, linear triatomic molecule.
