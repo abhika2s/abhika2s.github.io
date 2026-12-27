@@ -1,0 +1,10 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+p, li {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
