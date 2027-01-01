@@ -7,7 +7,7 @@ title: Home
 
 |Level I|Half One|Half Two|
 |:---:|:---:|:---:|
-|Mathematical Physics|MIT 18.03|MIT 18.100|
+|Mathematical Physics|MIT 18.032|MIT 18.100|
 |Classical Physics|MIT 8.012|MIT 8.03|
 |Quantum Physics|MIT 8.04|MIT 8.370|
 |Statistical Physics|MIT 8.21|MIT 8.231|
@@ -17,7 +17,7 @@ title: Home
 
 |Level II|Half One|Half Two|
 |:---:|:---:|:---:|
-|Mathematical Physics|MIT 18.04|MIT 18.303|
+|Mathematical Physics|MIT 18.102|MIT 18.112|
 |Classical Physics|MIT 8.223|MIT 8.224|
 |Quantum Physics|MIT 8.05|MIT 8.371|
 |Statistical Physics|MIT 8.044|MIT 18.600|
@@ -27,7 +27,7 @@ title: Home
 
 |Level III|Half One|Half Two|
 |:---:|:---:|:---:|
-|Mathematical Physics|MIT 18.06|MIT 18.703|
+|Mathematical Physics|MIT 18.700|MIT 18.703|
 |Classical Physics|MIT 8.09|MIT 8.901|
 |Quantum Physics|MIT 8.06|MIT 8.711|
 |Statistical Physics|MIT 8.08|MIT 18.650|
@@ -37,7 +37,7 @@ title: Home
 
 |Level IV|Half One|Half Two|
 |:---:|:---:|:---:|
-|Mathematical Physics|MIT 18.330|MIT 18.901|
+|Mathematical Physics|MIT 18.152|MIT 18.330|
 |Classical Physics|MIT 8.942|MIT 8.902|
 |Quantum Physics|MIT 8.321|MIT 8.421|
 |Statistical Physics|MIT 8.333|MIT 8.511|
@@ -47,7 +47,7 @@ title: Home
 
 |Level V|Half One|Half Two|
 |:---:|:---:|:---:|
-|Mathematical Physics|MIT 18.745|MIT 18.950|
+|Mathematical Physics|MIT 18.901|MIT 18.950|
 |Classical Physics|MIT 8.952|MIT 8.962|
 |Quantum Physics|MIT 8.322|MIT 8.422|
 |Statistical Physics|MIT 8.334|MIT 8.512|
